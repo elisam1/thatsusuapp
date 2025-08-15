@@ -1,0 +1,13 @@
+<!-- MiniAdminDashboardPage.xaml -->
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="thatsusuapp.Views.MiniAdminDashboardPage">
+    <StackLayout Padding="20">
+        <Label Text="Mini-Admin Dashboard" FontSize="24" />
+        <Button Text="Record Payment" />
+        <!-- Mini-Admin feature -->
+        <Button Text="View User Balance" />
+        <!-- Mini-Admin feature -->
+        <!-- Restrict other options -->
+    </StackLayout>
+</ContentPage>
